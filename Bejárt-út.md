@@ -16,8 +16,7 @@
 ## Felismerés:
    
 * Matching Contour by shapes cv2.matchShape
-* A szöveg írása közben (péntek 21:30) keresgéltem és ezeket találtam gyors tesztelésbe kezdetem, de majd holnap 
-  kiegészítem a kódot 
+* A szöveg írása közben (péntek 21:30) keresgéltem és ezeket találtam gyors tesztelésbe kezdetem
   * https://circuitdigest.com/tutorial/image-segmentation-using-opencv
   * https://circuitdigest.com/microcontroller-projects/license-plate-recognition-using-raspberry-pi-and-opencv
 * A Template matching-ről lenne majd kérdésem. Illetve más felismerő eljárásokról. Főleg a jó templatek elkészítéséről.
