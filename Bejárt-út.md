@@ -22,9 +22,10 @@
 * A Template matching-ről lenne majd kérdésem. Illetve más felismerő eljárásokról. Főleg a jó templatek elkészítéséről.
 
 ## Egyéb:
-## python,c++ kódok olvasása, elemzése és tesztelése
+* python,c++ kódok olvasása, elemzése és tesztelése
 
 ## Célok:
+* Finomhangolás. Elsősorban a jobb detektálás, mint a gyorsaság.
 * Jupyter: Egyes részfolyamatokról szeretnék jupyterben készített fájlokat is feltölteni. Főleg azért, hogy jobban értsem 
   a kódot. Továbbá azért, mert a kódom nagy részében beépített funkciókkal dolgozom, de ezekben főleg a képletek kódolásos  
   megoldására fókuszálnék. Valószínűleg ezeket fogom felhasználni a dokumentációban is. 
