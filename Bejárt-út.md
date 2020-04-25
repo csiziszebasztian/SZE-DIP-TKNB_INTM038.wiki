@@ -27,6 +27,6 @@
 ## Célok:
 * Finomhangolás. Elsősorban a jobb detektálás, felismerés, mint a gyorsaság.
 * Jupyter: Egyes részfolyamatokról szeretnék jupyterben készített fájlokat is feltölteni. Főleg azért, hogy jobban értsem 
-  a kódot. Továbbá azért, mert a kódom nagy részében beépített funkciókkal dolgozom, de ezekben főleg a képletek kódolásos  
+  a kódot. Továbbá azért, mert a kódom nagyrészében beépített funkciókkal dolgozom, de ezekben főleg a képletek kódolásos  
   megoldására fókuszálnék. Valószínűleg ezeket fogom felhasználni a dokumentációban is. 
 * A pythonnal még nem programoztam sokat (inkább c++ és java amiben otthon vagyok), ezért a jelenlegi kódom eléggé siralmas. Tervezem a szép átlátható kód elkészítését a működő kód után. 
