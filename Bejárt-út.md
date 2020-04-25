@@ -3,7 +3,7 @@
 * Képek konvertálása a színterek között. 
 * Képek binarizálása 
 * Maszk értékek tesztelése az egyes képeken (maskTest.py)
-* Éldetektálás: Canny, LoG
+* Éldetektálás: Canny, LoG  Traffic sign recognition application based on image processing techniques cikkben leírt   gondolatok megvalósításáról is szeretnék konzultálni.
 * Szennyeződések figyelembevétele
 * Különböző fényviszonyok, rongálódások tesztelése (nem mindent tudtam megvalósítani)
 * Binarizált képek kontúrok detektálása
@@ -23,6 +23,7 @@
 
 ## Egyéb:
 * python,c++ kódok olvasása, elemzése és tesztelése
+* Jelenleg volt olyan kód amit töröltem, tehát nem lesz nyoma.
 
 ## Célok:
 * Finomhangolás. Elsősorban a jobb detektálás, felismerés, mint a gyorsaság.
