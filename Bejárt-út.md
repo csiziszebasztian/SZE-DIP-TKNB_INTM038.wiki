@@ -16,7 +16,6 @@
 ## Felismerés:
    
 * Matching Contour by shapes cv2.matchShape
-* A szöveg írása közben (péntek 21:30) keresgéltem és ezeket találtam gyors tesztelésbe kezdetem, de majd holnap folytatom
 * A Template matching-ről lenne majd kérdésem. Illetve más felismerő eljárásokról. Jó templatek elkészítéséről. 
 
 ## Egyéb:
