@@ -11,7 +11,7 @@ https://www.udemy.com/course/python-for-computer-vision-object-detection/ kurzus
 
 2.TSR tensorflow:
 Képek detektálása thresholding-gal. Majd a roi-t a már korábban betanított CNN-nel felismerjük. 
-A problémám az, hogy CUDA kellene hozzá, és nekem nincsen elég erős GPU-m. Gondolom ezért nincsen a támogatott hardverek között. Ezért nem tudtam saját h5-os fájlt készíteni.
+A problémám az, hogy CUDA kellene hozzá, és nekem nincsen elég erős GPU-m. Gondolom ezért nincsen a támogatott hardverek között. Ezért nem tudtam saját h5-ös fájlt készíteni.
 
 3.TSR YOLO:
 Nagy mértékben csökkenti a kód méretét. Itt főleg a címkézés folyamata tartott volna sokáig, de detektálás és felismerés itt is egyszerre történne. A probléma azonban ugyanaz volt mint fent. Megoldás lehetett volna a Google colab, de sajnos pár hónapos kódok is csak errorokat dobálnak. Kész yolo formájú weight fájlokat pedig nem találtam az interneten. 
